@@ -2,6 +2,7 @@
 """
 Fetching todo lists for an employee from a REST API
 """
+import utils.session
 import requests
 import sys
 
